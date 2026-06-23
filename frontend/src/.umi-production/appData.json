@@ -1,0 +1,2058 @@
+{
+  "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+  "pkg": {
+    "name": "motor-demo-tool",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "dev": "umi dev",
+      "build": "umi build",
+      "start": "umi dev"
+    },
+    "dependencies": {
+      "@umijs/max": "^4.0.0",
+      "antd": "^5.0.0",
+      "react": "^18.0.0",
+      "react-dom": "^18.0.0",
+      "recharts": "^3.8.1"
+    },
+    "devDependencies": {
+      "typescript": "^5.0.0"
+    }
+  },
+  "pkgPath": "/data/openclaw/state/media/motor_demo_tool/frontend/package.json",
+  "plugins": {
+    "./node_modules/@umijs/core/dist/service/servicePlugin": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "preset",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/core/dist/service/servicePlugin.js",
+      "id": "./node_modules/@umijs/core/dist/service/servicePlugin",
+      "key": "servicePlugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "@umijs/preset-umi": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "preset",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/index.js",
+      "id": "@umijs/preset-umi",
+      "key": "umi",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 124
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/registerMethods": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/registerMethods.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/registerMethods",
+      "key": "registerMethods",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            1
+          ]
+        },
+        "register": 5
+      },
+      "enableBy": "register"
+    },
+    "@umijs/did-you-know": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/did-you-know/dist/plugin.js",
+      "id": "@umijs/did-you-know",
+      "key": "umijsDidYouKnow",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            21
+          ]
+        },
+        "register": 20
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/404/404": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/404/404.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/404/404",
+      "key": "404",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyRoutes": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev",
+      "key": "aiDev",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/appData/appData": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/appData/appData.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/appData/appData",
+      "key": "appData",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            73
+          ]
+        },
+        "register": 27
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/appData/umiInfo": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/appData/umiInfo",
+      "key": "umiInfo",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/check/check": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/check/check.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/check/check",
+      "key": "check",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheckConfig": [
+            0
+          ],
+          "onCheck": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/check/babel722": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/check/babel722.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/check/babel722",
+      "key": "babel722",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheck": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting",
+      "key": "codeSplitting",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins",
+      "key": "configPlugins",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            0
+          ]
+        },
+        "register": 125
+      },
+      "enableBy": "register"
+    },
+    "virtual: config-title": {
+      "id": "virtual: config-title",
+      "key": "title",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styles": {
+      "id": "virtual: config-styles",
+      "key": "styles",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-scripts": {
+      "id": "virtual: config-scripts",
+      "key": "scripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routes": {
+      "id": "virtual: config-routes",
+      "key": "routes",
+      "config": {
+        "onChange": "regenerateTmpFiles"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routeLoader": {
+      "id": "virtual: config-routeLoader",
+      "key": "routeLoader",
+      "config": {
+        "default": {
+          "moduleType": "esm"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-reactRouter5Compat": {
+      "id": "virtual: config-reactRouter5Compat",
+      "key": "reactRouter5Compat",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-presets": {
+      "id": "virtual: config-presets",
+      "key": "presets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-plugins": {
+      "id": "virtual: config-plugins",
+      "key": "plugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-npmClient": {
+      "id": "virtual: config-npmClient",
+      "key": "npmClient",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mountElementId": {
+      "id": "virtual: config-mountElementId",
+      "key": "mountElementId",
+      "config": {
+        "default": "root"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-metas": {
+      "id": "virtual: config-metas",
+      "key": "metas",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-links": {
+      "id": "virtual: config-links",
+      "key": "links",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-historyWithQuery": {
+      "id": "virtual: config-historyWithQuery",
+      "key": "historyWithQuery",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-history": {
+      "id": "virtual: config-history",
+      "key": "history",
+      "config": {
+        "default": {
+          "type": "browser"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-headScripts": {
+      "id": "virtual: config-headScripts",
+      "key": "headScripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esbuildMinifyIIFE": {
+      "id": "virtual: config-esbuildMinifyIIFE",
+      "key": "esbuildMinifyIIFE",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionRoutes": {
+      "id": "virtual: config-conventionRoutes",
+      "key": "conventionRoutes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionLayout": {
+      "id": "virtual: config-conventionLayout",
+      "key": "conventionLayout",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-base": {
+      "id": "virtual: config-base",
+      "key": "base",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-analyze": {
+      "id": "virtual: config-analyze",
+      "key": "analyze",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-writeToDisk": {
+      "id": "virtual: config-writeToDisk",
+      "key": "writeToDisk",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-transformRuntime": {
+      "id": "virtual: config-transformRuntime",
+      "key": "transformRuntime",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-theme": {
+      "id": "virtual: config-theme",
+      "key": "theme",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-targets": {
+      "id": "virtual: config-targets",
+      "key": "targets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgr": {
+      "id": "virtual: config-svgr",
+      "key": "svgr",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgo": {
+      "id": "virtual: config-svgo",
+      "key": "svgo",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-stylusLoader": {
+      "id": "virtual: config-stylusLoader",
+      "key": "stylusLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styleLoader": {
+      "id": "virtual: config-styleLoader",
+      "key": "styleLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspilerOptions": {
+      "id": "virtual: config-srcTranspilerOptions",
+      "key": "srcTranspilerOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspiler": {
+      "id": "virtual: config-srcTranspiler",
+      "key": "srcTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-sassLoader": {
+      "id": "virtual: config-sassLoader",
+      "key": "sassLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-runtimePublicPath": {
+      "id": "virtual: config-runtimePublicPath",
+      "key": "runtimePublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-purgeCSS": {
+      "id": "virtual: config-purgeCSS",
+      "key": "purgeCSS",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-publicPath": {
+      "id": "virtual: config-publicPath",
+      "key": "publicPath",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-proxy": {
+      "id": "virtual: config-proxy",
+      "key": "proxy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-postcssLoader": {
+      "id": "virtual: config-postcssLoader",
+      "key": "postcssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-outputPath": {
+      "id": "virtual: config-outputPath",
+      "key": "outputPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-normalCSSLoaderModules": {
+      "id": "virtual: config-normalCSSLoaderModules",
+      "key": "normalCSSLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mfsu": {
+      "id": "virtual: config-mfsu",
+      "key": "mfsu",
+      "config": {
+        "default": {
+          "strategy": "eager"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mdx": {
+      "id": "virtual: config-mdx",
+      "key": "mdx",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-manifest": {
+      "id": "virtual: config-manifest",
+      "key": "manifest",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-lessLoader": {
+      "id": "virtual: config-lessLoader",
+      "key": "lessLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifierOptions": {
+      "id": "virtual: config-jsMinifierOptions",
+      "key": "jsMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifier": {
+      "id": "virtual: config-jsMinifier",
+      "key": "jsMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-inlineLimit": {
+      "id": "virtual: config-inlineLimit",
+      "key": "inlineLimit",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-ignoreMomentLocale": {
+      "id": "virtual: config-ignoreMomentLocale",
+      "key": "ignoreMomentLocale",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-https": {
+      "id": "virtual: config-https",
+      "key": "https",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-hash": {
+      "id": "virtual: config-hash",
+      "key": "hash",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-forkTSChecker": {
+      "id": "virtual: config-forkTSChecker",
+      "key": "forkTSChecker",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-fastRefresh": {
+      "id": "virtual: config-fastRefresh",
+      "key": "fastRefresh",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraPostCSSPlugins": {
+      "id": "virtual: config-extraPostCSSPlugins",
+      "key": "extraPostCSSPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPresets": {
+      "id": "virtual: config-extraBabelPresets",
+      "key": "extraBabelPresets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPlugins": {
+      "id": "virtual: config-extraBabelPlugins",
+      "key": "extraBabelPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelIncludes": {
+      "id": "virtual: config-extraBabelIncludes",
+      "key": "extraBabelIncludes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-externals": {
+      "id": "virtual: config-externals",
+      "key": "externals",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esm": {
+      "id": "virtual: config-esm",
+      "key": "esm",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-devtool": {
+      "id": "virtual: config-devtool",
+      "key": "devtool",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-depTranspiler": {
+      "id": "virtual: config-depTranspiler",
+      "key": "depTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-define": {
+      "id": "virtual: config-define",
+      "key": "define",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-deadCode": {
+      "id": "virtual: config-deadCode",
+      "key": "deadCode",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssPublicPath": {
+      "id": "virtual: config-cssPublicPath",
+      "key": "cssPublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifierOptions": {
+      "id": "virtual: config-cssMinifierOptions",
+      "key": "cssMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifier": {
+      "id": "virtual: config-cssMinifier",
+      "key": "cssMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoaderModules": {
+      "id": "virtual: config-cssLoaderModules",
+      "key": "cssLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoader": {
+      "id": "virtual: config-cssLoader",
+      "key": "cssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-copy": {
+      "id": "virtual: config-copy",
+      "key": "copy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-checkDepCssModules": {
+      "id": "virtual: config-checkDepCssModules",
+      "key": "checkDepCssModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-chainWebpack": {
+      "id": "virtual: config-chainWebpack",
+      "key": "chainWebpack",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cacheDirectoryPath": {
+      "id": "virtual: config-cacheDirectoryPath",
+      "key": "cacheDirectoryPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-babelLoaderCustomize": {
+      "id": "virtual: config-babelLoaderCustomize",
+      "key": "babelLoaderCustomize",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoprefixer": {
+      "id": "virtual: config-autoprefixer",
+      "key": "autoprefixer",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoCSSModules": {
+      "id": "virtual: config-autoCSSModules",
+      "key": "autoCSSModules",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-alias": {
+      "id": "virtual: config-alias",
+      "key": "alias",
+      "config": {
+        "default": {
+          "umi": "@@/exports",
+          "react": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react",
+          "react-dom": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-dom",
+          "react-router": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-router",
+          "react-router-dom": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-router-dom"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin",
+      "key": "crossorigin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand",
+      "key": "depsOnDemand",
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/devTool/devTool": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/devTool/devTool.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/devTool/devTool",
+      "key": "devTool",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker",
+      "key": "esbuildHelperChecker",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 83
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/esmi/esmi": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/esmi/esmi.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/esmi/esmi",
+      "key": "esmi",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 81
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic",
+      "key": "exportStatic",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 101
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/favicons/favicons": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/favicons/favicons.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/favicons/favicons",
+      "key": "favicons",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/helmet/helmet": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/helmet/helmet.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/helmet/helmet",
+      "key": "helmet",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/icons/icons": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/icons/icons.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/icons/icons",
+      "key": "icons",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mock/mock": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/mock/mock.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mock/mock",
+      "key": "mock",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 32
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mpa/mpa": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/mpa/mpa.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mpa/mpa",
+      "key": "mpa",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/okam/okam": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/okam/okam",
+      "key": "okam",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/overrides/overrides": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/overrides/overrides.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/overrides/overrides",
+      "key": "overrides",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency",
+      "key": "phantomDependency",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill",
+      "key": "polyfill",
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            17
+          ]
+        },
+        "register": 2
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill",
+      "key": "publicPathPolyfill",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/prepare/prepare": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/prepare/prepare.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/prepare/prepare",
+      "key": "prepare",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch",
+      "key": "routePrefetch",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise",
+      "key": "stagewise",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/terminal/terminal": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/terminal/terminal.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/terminal/terminal",
+      "key": "terminal",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles",
+      "key": "tmpFiles",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 7
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader",
+      "key": "clientLoader",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps",
+      "key": "routeProps",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/ssr/ssr": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/ssr/ssr.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/ssr/ssr",
+      "key": "ssr",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 6
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes",
+      "key": "configTypes",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/transform/transform": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/transform/transform.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/transform/transform",
+      "key": "transform",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport",
+      "key": "lowImport",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/vite/vite": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/vite/vite.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/vite/vite",
+      "key": "vite",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute",
+      "key": "apiRoute",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 10
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/monorepo/redirect": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/monorepo/redirect",
+      "key": "monorepoRedirect",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 59
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/test/test": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/test/test.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/test/test",
+      "key": "test",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent",
+      "key": "clickToComponent",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/legacy/legacy": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/legacy/legacy.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/legacy/legacy",
+      "key": "legacy",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose",
+      "key": "classPropertiesLoose",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/webpack/webpack": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/webpack/webpack.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/webpack/webpack",
+      "key": "preset-umi:webpack",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/swc/swc": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/swc/swc.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/swc/swc",
+      "key": "swc",
+      "config": {},
+      "time": {
+        "hooks": {
+          "addOnDemandDeps": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/ui/ui": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/ui/ui.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/ui/ui",
+      "key": "ui",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/mako/mako": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/mako/mako.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/mako/mako",
+      "key": "mako",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack",
+      "key": "utoopack",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian",
+      "key": "hmrGuardian",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad",
+      "key": "routePreloadOnLoad",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 23
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/forget/forget": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/forget/forget.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/forget/forget",
+      "key": "forget",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config"
+    },
+    "./node_modules/@umijs/preset-umi/dist/features/bundler/bundler": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/features/bundler/bundler.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/features/bundler/bundler",
+      "key": "preset-umi:bundler",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/build": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/build.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/build",
+      "key": "build",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 6
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/config/config": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/config/config.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/config/config",
+      "key": "config",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 55
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/dev/dev": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/dev/dev",
+      "key": "dev",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 75
+      }
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/help": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/help.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/help",
+      "key": "help",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/lint": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/lint.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/lint",
+      "key": "lint",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/setup": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/setup.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/setup",
+      "key": "setup",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/deadcode": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/deadcode.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/deadcode",
+      "key": "deadcode",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/version": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/version.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/version",
+      "key": "version",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/page": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/page.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/page",
+      "key": "generator:page",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/prettier": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/prettier.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/prettier",
+      "key": "generator:prettier",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig",
+      "key": "generator:tsconfig",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/jest": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/jest.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/jest",
+      "key": "generator:jest",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss",
+      "key": "generator:tailwindcss",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/dva": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/dva.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/dva",
+      "key": "generator:dva",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/component": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/component.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/component",
+      "key": "generator:component",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/mock": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/mock.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/mock",
+      "key": "generator:mock",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/cypress": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/cypress.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/cypress",
+      "key": "generator:cypress",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/api": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/api.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/api",
+      "key": "generator:api",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/generators/precommit": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/generators/precommit.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/precommit",
+      "key": "generator:precommit",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/plugin": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/plugin.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/plugin",
+      "key": "command:plugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/verify-commit": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/verify-commit.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/verify-commit",
+      "key": "verifyCommit",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/preview": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/preview.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/preview",
+      "key": "preview",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 17
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu.js",
+      "id": "./node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu",
+      "key": "mfsu-cli",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    },
+    "@umijs/plugin-run": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/plugin-run/dist/index.js",
+      "id": "@umijs/plugin-run",
+      "key": "run",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "register"
+    },
+    "./node_modules/@umijs/core/dist/service/generatePlugin": {
+      "cwd": "/data/openclaw/state/media/motor_demo_tool/frontend",
+      "type": "plugin",
+      "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/core/dist/service/generatePlugin.js",
+      "id": "./node_modules/@umijs/core/dist/service/generatePlugin",
+      "key": "generatePlugin",
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register"
+    }
+  },
+  "presets": [],
+  "name": "build",
+  "args": {
+    "_": []
+  },
+  "userConfig": {
+    "npmClient": "npm",
+    "routes": [
+      {
+        "path": "/",
+        "component": "index"
+      }
+    ],
+    "proxy": {
+      "/api": {
+        "target": "http://localhost:8000",
+        "changeOrigin": true
+      }
+    }
+  },
+  "mainConfigFile": "/data/openclaw/state/media/motor_demo_tool/frontend/.umirc.ts",
+  "config": {
+    "routeLoader": {
+      "moduleType": "esm"
+    },
+    "mountElementId": "root",
+    "history": {
+      "type": "browser"
+    },
+    "base": "/",
+    "svgr": {},
+    "publicPath": "/",
+    "mfsu": {
+      "strategy": "eager"
+    },
+    "ignoreMomentLocale": true,
+    "externals": {},
+    "autoCSSModules": true,
+    "alias": {
+      "umi": "@@/exports",
+      "react": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react",
+      "react-dom": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-dom",
+      "react-router": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-router",
+      "react-router-dom": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-router-dom",
+      "@": "/data/openclaw/state/media/motor_demo_tool/frontend/src",
+      "@@": "/data/openclaw/state/media/motor_demo_tool/frontend/src/.umi-production",
+      "regenerator-runtime": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/@umijs/preset-umi/node_modules/regenerator-runtime"
+    },
+    "npmClient": "npm",
+    "routes": [
+      {
+        "path": "/",
+        "component": "index"
+      }
+    ],
+    "proxy": {
+      "/api": {
+        "target": "http://localhost:8000",
+        "changeOrigin": true
+      }
+    },
+    "targets": {
+      "chrome": 80
+    }
+  },
+  "routes": {
+    "1": {
+      "path": "/",
+      "file": "@/pages/index.tsx",
+      "id": "1",
+      "absPath": "/",
+      "__content": "import {\n  Alert,\n  Button,\n  Input,\n  InputNumber,\n  Popover,\n  Select,\n  Table,\n  Tag,\n  Typography,\n} from 'antd';\nimport type { ColumnsType } from 'antd/es/table';\nimport { PlusOutlined } from '@ant-design/icons';\nimport React, { useEffect, useState } from 'react';\nimport {\n  CartesianGrid,\n  Legend,\n  Line,\n  LineChart,\n  ReferenceArea,\n  ResponsiveContainer,\n  Tooltip,\n  XAxis,\n  YAxis,\n} from 'recharts';\nimport { connectDevice, executeCommand, getMotors } from '../api/motor';\nimport type { MotorSegments, Segment } from '../types/motor';\nimport styles from './index.module.css';\n\nconst DEFAULT_MAX_TIME = 60;\n\nconst MOTOR_NAMES = [\n  'sbrush_motor',\n  'sbrush_extr_motor',\n  'Steam_heat_module',\n  'Steam_pump',\n  'lowcost_mop_motor',\n  'mop_2nd_arm',\n  'roll_brush_motor',\n  'roll_brush_lift',\n  'fan_motor',\n];\n\nconst MOTOR_COLORS = [\n  '#1890ff',\n  '#52c41a',\n  '#faad14',\n  '#f5222d',\n  '#722ed1',\n  '#13c2c2',\n  '#eb2f96',\n  '#fa8c16',\n  '#a0d911',\n];\n\nfunction buildDefaultSegments(motors: string[], maxTime: number): MotorSegments {\n  const result: MotorSegments = {};\n  for (const m of motors) {\n    result[m] = [[0, maxTime, 0]];\n  }\n  return result;\n}\n\nfunction maxSegCount(segments: MotorSegments): number {\n  return Math.max(...Object.values(segments).map((segs) => segs.length), 1);\n}\n\ntype ChartPoint = { time: number; [key: string]: number };\n\nfunction findSegmentAtTime(\n  motorName: string,\n  time: number,\n  segments: MotorSegments,\n): number | null {\n  const segs = segments[motorName] ?? [];\n  for (let i = 0; i < segs.length; i++) {\n    const [start, end] = segs[i];\n    if (time >= start && time <= end) return i;\n  }\n  return null;\n}\n\nfunction buildChartData(\n  segments: MotorSegments,\n  motors: string[],\n  maxTime: number,\n): ChartPoint[] {\n  const timeMap = new Map<number, ChartPoint>();\n\n  const getOrCreate = (t: number): ChartPoint => {\n    if (!timeMap.has(t)) timeMap.set(t, { time: t });\n    return timeMap.get(t)!;\n  };\n\n  getOrCreate(0);\n  getOrCreate(maxTime);\n\n  for (const motor of motors) {\n    const segs = segments[motor] ?? [];\n    for (const [start, end, voltage] of segs) {\n      getOrCreate(start)[motor] = voltage;\n      getOrCreate(end)[motor] = voltage;\n    }\n  }\n\n  return Array.from(timeMap.values()).sort((a, b) => a.time - b.time);\n}\n\ninterface CellEditorProps {\n  seg: Segment;\n  onSave: (next: Segment) => void;\n  onFocus?: () => void;\n  isSelected?: boolean;\n}\n\nfunction CellEditor({ seg, onSave, onFocus, isSelected }: CellEditorProps) {\n  const [start, setStart] = useState(seg[0]);\n  const [end, setEnd] = useState(seg[1]);\n  const [voltage, setVoltage] = useState(seg[2]);\n  const [open, setOpen] = useState(false);\n\n  const content = (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: 8, width: 200 }}>\n      <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>\n        <span style={{ width: 56 }}>开始(s):</span>\n        <InputNumber\n          value={start}\n          min={0}\n          onChange={(v) => setStart(v ?? 0)}\n          style={{ flex: 1 }}\n        />\n      </div>\n      <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>\n        <span style={{ width: 56 }}>结束(s):</span>\n        <InputNumber\n          value={end}\n          min={0}\n          onChange={(v) => setEnd(v ?? 0)}\n          style={{ flex: 1 }}\n        />\n      </div>\n      <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>\n        <span style={{ width: 56 }}>控制值:</span>\n        <InputNumber\n          value={voltage}\n          onChange={(v) => setVoltage(v ?? 0)}\n          style={{ flex: 1 }}\n        />\n      </div>\n      <Button\n        type=\"primary\"\n        size=\"small\"\n        onClick={() => {\n          onSave([start, end, voltage]);\n          setOpen(false);\n        }}\n      >\n        确定\n      </Button>\n    </div>\n  );\n\n  return (\n    <Popover content={content} trigger=\"click\" open={open} onOpenChange={(v) => {\n      setOpen(v);\n      if (v && onFocus) onFocus();\n    }}>\n      <div style={{\n        cursor: 'pointer',\n        padding: '2px 4px',\n        minWidth: 60,\n        textAlign: 'center',\n        ...(isSelected ? { backgroundColor: '#e6f4ff', border: '2px solid #1890ff', borderRadius: 4 } : {}),\n      }}>\n        {seg[2]}\n      </div>\n    </Popover>\n  );\n}\n\nexport default function IndexPage() {\n  const [motors, setMotors] = useState<string[]>(MOTOR_NAMES);\n  const [selectedMotors, setSelectedMotors] = useState<string[]>(MOTOR_NAMES);\n  const [ip, setIp] = useState('');\n  const [connectedIp, setConnectedIp] = useState('');\n  const [connecting, setConnecting] = useState(false);\n  const [connectError, setConnectError] = useState('');\n  const [maxTime, setMaxTime] = useState(DEFAULT_MAX_TIME);\n  const [segments, setSegments] = useState<MotorSegments>(\n    buildDefaultSegments(MOTOR_NAMES, DEFAULT_MAX_TIME),\n  );\n  const [generatedCmd, setGeneratedCmd] = useState('');\n  const [executing, setExecuting] = useState(false);\n  const [execResult, setExecResult] = useState('');\n  const [selectedSeg, setSelectedSeg] = useState<{ motorName: string; segIndex: number } | null>(null);\n  const [editStart, setEditStart] = useState(0);\n  const [editEnd, setEditEnd] = useState(0);\n  const [editValue, setEditValue] = useState(0);\n\n  useEffect(() => {\n    if (selectedSeg === null) return;\n    const seg = segments[selectedSeg.motorName]?.[selectedSeg.segIndex];\n    if (!seg) return;\n    setEditStart(seg[0]);\n    setEditEnd(seg[1]);\n    setEditValue(seg[2]);\n  }, [selectedSeg]);\n\n  useEffect(() => {\n    getMotors()\n      .then((names) => {\n        setMotors(names);\n        setSelectedMotors(names);\n        setSegments(buildDefaultSegments(names, maxTime));\n      })\n      .catch(() => {});\n  }, []);\n\n  const handleConnect = async () => {\n    setConnecting(true);\n    setConnectError('');\n    try {\n      const result = await connectDevice(ip.trim());\n      if (result.connected) {\n        setConnectedIp(ip.trim());\n      } else {\n        setConnectError(result.output || '连接失败');\n      }\n    } catch (e: unknown) {\n      setConnectError(e instanceof Error ? e.message : '连接失败');\n    } finally {\n      setConnecting(false);\n    }\n  };\n\n  const handleMaxTimeChange = (val: number | null) => {\n    const t = val ?? 1;\n    setMaxTime(t);\n    setSegments((prev) => {\n      const next: MotorSegments = {};\n      for (const m of motors) {\n        next[m] = (prev[m] ?? [[0, t, 0]]).map((seg) => [seg[0], seg[1], seg[2]] as Segment);\n      }\n      return next;\n    });\n  };\n\n  const updateSegment = (motor: string, idx: number, next: Segment) => {\n    setSegments((prev) => {\n      const segs = [...(prev[motor] ?? [])];\n      segs[idx] = next;\n      return { ...prev, [motor]: segs };\n    });\n  };\n\n  const addSegment = (motor: string) => {\n    setSegments((prev) => {\n      const segs = [...(prev[motor] ?? [])];\n      const lastEnd = segs.length > 0 ? segs[segs.length - 1][1] : 0;\n      segs.push([lastEnd, maxTime, 0]);\n      return { ...prev, [motor]: segs };\n    });\n  };\n\n  const deleteSegment = (motor: string, idx: number) => {\n    setSegments((prev) => {\n      const segs = [...(prev[motor] ?? [])];\n      segs.splice(idx, 1);\n      return { ...prev, [motor]: segs };\n    });\n    setSelectedSeg(null);\n  };\n\n  const handleGenerate = () => {\n    const definition: Record<string, Segment[]> = {};\n    for (const motor of motors) {\n      const segs = segments[motor] ?? [];\n      const hasActivity = segs.some((seg) => seg[2] !== 0);\n      if (hasActivity) {\n        definition[motor] = segs;\n      }\n    }\n    const defJson = JSON.stringify(definition).replace(/\"/g, '\\\\\\\\\\\\\"');\n    const cmd = `avacmd clb \"{\\\\\"type\\\\\":\\\\\"system\\\\\",\\\\\"cmd\\\\\":\\\\\"motor_demo\\\\\",\\\\\"definition\\\\\":\\\\\"${defJson}\\\\\"}\"`;\n    setGeneratedCmd(cmd);\n  };\n\n  const handleExecute = async () => {\n    if (!connectedIp) {\n      setExecResult('请先连接机器');\n      return;\n    }\n    if (!generatedCmd) {\n      setExecResult('请先生成命令');\n      return;\n    }\n    setExecuting(true);\n    try {\n      const result = await executeCommand(connectedIp, generatedCmd);\n      setExecResult(result.output);\n    } catch (e: unknown) {\n      setExecResult(e instanceof Error ? e.message : '执行失败');\n    } finally {\n      setExecuting(false);\n    }\n  };\n\n  const handleReset = () => {\n    setIp('');\n    setConnectedIp('');\n    setConnectError('');\n    setMaxTime(DEFAULT_MAX_TIME);\n    setSegments(buildDefaultSegments(motors, DEFAULT_MAX_TIME));\n    setGeneratedCmd('');\n    setExecResult('');\n    setSelectedSeg(null);\n  };\n\n  useEffect(() => {\n    if (selectedSeg !== null && !selectedMotors.includes(selectedSeg.motorName)) {\n      setSelectedSeg(null);\n    }\n  }, [selectedMotors, selectedSeg]);\n\n  const visibleMotors = motors.filter((m) => selectedMotors.includes(m));\n\n  const chartData = buildChartData(segments, motors, maxTime);\n  const segCount = maxSegCount(segments);\n\n  const segColumns: ColumnsType<{ motorName: string }> = Array.from(\n    { length: segCount },\n    (_, i) => ({\n      title: `段 ${i + 1}`,\n      key: `seg_${i}`,\n      render: (_: unknown, record: { motorName: string }) => {\n        const seg = segments[record.motorName]?.[i];\n        if (!seg) return <span>—</span>;\n        return (\n          <CellEditor\n            seg={seg}\n            onSave={(next) => updateSegment(record.motorName, i, next)}\n            onFocus={() => setSelectedSeg({ motorName: record.motorName, segIndex: i })}\n            isSelected={selectedSeg?.motorName === record.motorName && selectedSeg?.segIndex === i}\n          />\n        );\n      },\n    }),\n  );\n\n  const columns: ColumnsType<{ motorName: string }> = [\n    {\n      title: '电机名称',\n      dataIndex: 'motorName',\n      key: 'motorName',\n      fixed: 'left',\n      width: 180,\n    },\n    ...segColumns,\n    {\n      title: '操作',\n      key: 'actions',\n      render: (_: unknown, record: { motorName: string }) => (\n        <Button\n          icon={<PlusOutlined />}\n          size=\"small\"\n          onClick={() => addSegment(record.motorName)}\n        >\n          添加段\n        </Button>\n      ),\n    },\n  ];\n\n  const tableData = visibleMotors.map((m) => ({ motorName: m, key: m }));\n\n  return (\n    <div className={styles.container}>\n      <div className={styles.connectRow}>\n        <Input\n          placeholder=\"输入机器 IP\"\n          value={ip}\n          onChange={(e) => setIp(e.target.value)}\n          style={{ width: 200 }}\n          onPressEnter={handleConnect}\n        />\n        <Button type=\"primary\" onClick={handleConnect} loading={connecting}>\n          连接\n        </Button>\n        {connectedIp ? (\n          <Tag color=\"success\">已连接 {connectedIp}</Tag>\n        ) : (\n          <Tag color=\"default\">未连接</Tag>\n        )}\n      </div>\n\n      {connectError && (\n        <Alert\n          message={connectError}\n          type=\"error\"\n          showIcon\n          closable\n          onClose={() => setConnectError('')}\n          style={{ marginBottom: 16 }}\n        />\n      )}\n\n      <div className={styles.timeRangeRow}>\n        <span>时间范围：0 到</span>\n        <InputNumber\n          value={maxTime}\n          min={1}\n          max={3600}\n          onChange={handleMaxTimeChange}\n        />\n        <span>秒</span>\n      </div>\n\n      <div className={styles.timeRangeRow}>\n        <span>显示电机：</span>\n        <Select\n          mode=\"multiple\"\n          style={{ minWidth: 300, flex: 1 }}\n          options={motors.map((m) => ({ label: m, value: m }))}\n          value={selectedMotors}\n          onChange={setSelectedMotors}\n          placeholder=\"选择要显示的电机\"\n          maxTagCount=\"responsive\"\n        />\n      </div>\n\n      <div className={styles.commandArea}>\n        {visibleMotors.map((motor) => {\n          const idx = motors.indexOf(motor);\n          const isLast = motor === visibleMotors[visibleMotors.length - 1];\n          return (\n            <div key={motor} style={{ width: '100%' }}>\n              <ResponsiveContainer width=\"100%\" height={isLast ? 120 : 90}>\n                <LineChart\n                  data={chartData}\n                  margin={{ top: 5, right: 20, bottom: isLast ? 25 : 0, left: 20 }}\n                  onClick={(e) => {\n                    const time = parseFloat(e?.activeLabel ?? '');\n                    if (isNaN(time)) return;\n                    const segIndex = findSegmentAtTime(motor, time, segments);\n                    if (segIndex === null) {\n                      setSelectedSeg(null);\n                      return;\n                    }\n                    setSelectedSeg((prev) =>\n                      prev?.motorName === motor && prev?.segIndex === segIndex\n                        ? null\n                        : { motorName: motor, segIndex },\n                    );\n                  }}\n                >\n                  <CartesianGrid strokeDasharray=\"3 3\" />\n                  <XAxis\n                    dataKey=\"time\"\n                    type=\"number\"\n                    domain={[0, maxTime]}\n                    allowDataOverflow\n                    tickCount={10}\n                    hide={!isLast}\n                    label={\n                      isLast\n                        ? { value: '时间 (s)', position: 'insideBottomRight', offset: -10 }\n                        : undefined\n                    }\n                  />\n                  <YAxis\n                    label={{ value: '控制值', angle: -90, position: 'insideLeft' }}\n                  />\n                  <Tooltip />\n                  <Legend />\n                  <Line\n                    type=\"stepAfter\"\n                    dataKey={motor}\n                    stroke={MOTOR_COLORS[idx % MOTOR_COLORS.length]}\n                    strokeWidth={2.5}\n                    dot={false}\n                    isAnimationActive={false}\n                    strokeOpacity={\n                      selectedSeg === null || selectedSeg.motorName === motor ? 1 : 0.3\n                    }\n                  />\n                  {selectedSeg?.motorName === motor && (() => {\n                    const seg = segments[motor]?.[selectedSeg.segIndex];\n                    return seg ? (\n                      <ReferenceArea\n                        x1={seg[0]}\n                        x2={seg[1]}\n                        fill={MOTOR_COLORS[idx % MOTOR_COLORS.length]}\n                        fillOpacity={0.2}\n                        stroke={MOTOR_COLORS[idx % MOTOR_COLORS.length]}\n                        strokeOpacity={0.5}\n                      />\n                    ) : null;\n                  })()}\n                </LineChart>\n              </ResponsiveContainer>\n            </div>\n          );\n        })}\n      </div>\n\n      {selectedSeg !== null && (() => {\n        const motorIdx = motors.indexOf(selectedSeg.motorName);\n        const color = MOTOR_COLORS[motorIdx % MOTOR_COLORS.length];\n        return (\n          <div className={styles.editPanel}>\n            <Tag color={color}>{selectedSeg.motorName}</Tag>\n            <span>开始(s):</span>\n            <InputNumber value={editStart} min={0} onChange={(v) => setEditStart(v ?? 0)} style={{ width: 90 }} />\n            <span>结束(s):</span>\n            <InputNumber value={editEnd} min={0} onChange={(v) => setEditEnd(v ?? 0)} style={{ width: 90 }} />\n            <span>控制值:</span>\n            <InputNumber value={editValue} onChange={(v) => setEditValue(v ?? 0)} style={{ width: 90 }} />\n            <Button type=\"primary\" size=\"small\" onClick={() => {\n              updateSegment(selectedSeg.motorName, selectedSeg.segIndex, [editStart, editEnd, editValue]);\n              const segsAfter = segments[selectedSeg.motorName] ?? [];\n              if (selectedSeg.segIndex >= segsAfter.length) setSelectedSeg(null);\n            }}>\n              保存修改\n            </Button>\n            <Button danger size=\"small\" onClick={() => deleteSegment(selectedSeg.motorName, selectedSeg.segIndex)}>\n              删除此段\n            </Button>\n            <Button size=\"small\" onClick={() => setSelectedSeg(null)}>\n              取消选择\n            </Button>\n          </div>\n        );\n      })()}\n\n      <Table\n        columns={columns}\n        dataSource={tableData}\n        pagination={false}\n        scroll={{ x: 'max-content' }}\n        size=\"small\"\n        bordered\n        style={{ marginTop: 16 }}\n      />\n\n      <div className={styles.actionRow}>\n        <Button type=\"primary\" onClick={handleGenerate}>\n          生成命令\n        </Button>\n        <Button onClick={handleExecute} loading={executing}>\n          执行\n        </Button>\n        <Button danger onClick={handleReset}>\n          重置\n        </Button>\n      </div>\n\n      {generatedCmd && (\n        <div className={styles.commandArea}>\n          <Typography.Text strong>生成的命令：</Typography.Text>\n          <Input.TextArea\n            value={generatedCmd}\n            readOnly\n            autoSize={{ minRows: 3, maxRows: 8 }}\n            style={{ marginTop: 8, fontFamily: 'monospace' }}\n          />\n          <Typography.Paragraph\n            copyable={{ text: generatedCmd }}\n            style={{ marginTop: 4 }}\n          >\n            复制命令\n          </Typography.Paragraph>\n        </div>\n      )}\n\n      {execResult && (\n        <div>\n          <Typography.Text strong>执行结果：</Typography.Text>\n          <pre className={styles.resultArea}>{execResult}</pre>\n        </div>\n      )}\n    </div>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/data/openclaw/state/media/motor_demo_tool/frontend/src/pages/index.tsx"
+    }
+  },
+  "apiRoutes": {
+    "motor": {
+      "path": "motor",
+      "id": "motor",
+      "file": "motor.ts",
+      "absPath": "/motor",
+      "__content": "export async function getMotors(): Promise<string[]> {\n  const res = await fetch('/api/motors');\n  const json = await res.json();\n  return json.data as string[];\n}\n\nexport async function connectDevice(\n  ip: string,\n): Promise<{ output: string; connected: boolean }> {\n  const res = await fetch('/api/adb/connect', {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ ip }),\n  });\n  const json = await res.json();\n  if (json.code !== 0) throw new Error(json.message);\n  return json.data;\n}\n\nexport async function executeCommand(\n  ip: string,\n  command: string,\n): Promise<{ output: string; exit_code: number }> {\n  const res = await fetch('/api/adb/execute', {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ ip, command }),\n  });\n  const json = await res.json();\n  if (json.code !== 0) throw new Error(json.message);\n  return json.data;\n}\n"
+    }
+  },
+  "hasSrcDir": true,
+  "npmClient": "npm",
+  "umi": {
+    "version": "4.6.59",
+    "name": "Umi",
+    "importSource": "umi",
+    "cliName": "umi"
+  },
+  "bundleStatus": {
+    "done": false
+  },
+  "mfsuBundleStatus": {
+    "done": false
+  },
+  "react": {
+    "version": "18.3.1",
+    "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react"
+  },
+  "react-dom": {
+    "version": "18.3.1",
+    "path": "/data/openclaw/state/media/motor_demo_tool/frontend/node_modules/react-dom"
+  },
+  "appJS": null,
+  "locale": "en-US",
+  "globalCSS": [],
+  "globalJS": [],
+  "overridesCSS": [],
+  "bundler": "webpack",
+  "framework": "react",
+  "typescript": {
+    "tsVersion": "5.9.3",
+    "tslibVersion": "2.8.1"
+  },
+  "faviconFiles": []
+}
